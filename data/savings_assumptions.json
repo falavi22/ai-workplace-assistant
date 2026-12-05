@@ -1,0 +1,48 @@
+{
+  "currency": "EUR",
+  "hourly_cost": 55,
+  "working_weeks_per_year": 46,
+  "activities": {
+    "email_analysis": {
+      "label": "Email triage and task extraction",
+      "unit": "email",
+      "manual_minutes": 3.0,
+      "assisted_minutes": 1.0,
+      "weekly_volume": 60
+    },
+    "meeting_summary": {
+      "label": "Meeting notes and action items",
+      "unit": "meeting",
+      "manual_minutes": 15.0,
+      "assisted_minutes": 4.0,
+      "weekly_volume": 6
+    },
+    "scheduling": {
+      "label": "Scheduling with conflict check",
+      "unit": "calendar change",
+      "manual_minutes": 8.0,
+      "assisted_minutes": 2.0,
+      "weekly_volume": 5
+    },
+    "task_capture": {
+      "label": "Recording tasks in the tracker",
+      "unit": "task",
+      "manual_minutes": 1.5,
+      "assisted_minutes": 0.5,
+      "weekly_volume": 15
+    },
+    "daily_summary": {
+      "label": "Daily planning",
+      "unit": "day",
+      "manual_minutes": 10.0,
+      "assisted_minutes": 3.0,
+      "weekly_volume": 5
+    }
+  },
+  "notes": [
+    "All values are illustrative assumptions for a single knowledge worker, not measurements.",
+    "assisted_minutes includes the human time to review and approve the assistant's output.",
+    "Edit this file to reflect your own team's volumes and costs; the calculation is linear and transparent.",
+    "Model latency is not counted as human time because the user can do other work while it runs."
+  ]
+}

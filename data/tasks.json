@@ -1,0 +1,17 @@
+[
+  {"title": "Finalize peak-week staffing plan", "due_date": "2026-12-09", "priority": "high", "status": "in_progress", "owner": "tom"},
+  {"title": "Review carrier contract renewal", "due_date": "2026-12-11", "priority": "medium", "status": "open"},
+  {"title": "Approve November overtime report", "due_date": "2026-12-04", "priority": "medium", "status": "open"},
+  {"title": "Update warehouse safety checklist", "due_date": "2026-12-03", "priority": "high", "status": "open"},
+  {"title": "Prepare Q1 OKR draft", "due_date": "2026-12-16", "priority": "medium", "status": "open"},
+  {"title": "Order replacement scanner batteries", "due_date": null, "priority": "low", "status": "open"},
+  {"title": "Plan year-end team celebration", "due_date": "2026-12-18", "priority": "low", "status": "open"},
+  {"title": "Send weekly KPI report", "due_date": "2026-12-07", "priority": "medium", "status": "open"},
+  {"title": "Renew forklift operator certifications", "due_date": "2026-12-31", "priority": "medium", "status": "open"},
+  {"title": "Review temp agency contract", "due_date": "2026-12-08", "priority": "high", "status": "open"},
+  {"title": "Clean up shared drive folders", "due_date": null, "priority": "low", "status": "open"},
+  {"title": "Respond to customer audit questionnaire", "due_date": "2026-12-10", "priority": "high", "status": "open"},
+  {"title": "Book venue for Q1 kickoff", "due_date": "2027-01-08", "priority": "low", "status": "open"},
+  {"title": "Submit October expense report", "due_date": "2026-11-30", "priority": "low", "status": "done"},
+  {"title": "Update supplier contact list", "due_date": "2026-12-02", "priority": "low", "status": "done"}
+]

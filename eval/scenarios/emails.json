@@ -1,0 +1,52 @@
+{
+  "_doc": "Ground truth for email task extraction. A predicted task matches a gold task when every keyword group (alternatives separated by '|') is a substring of its lower-cased title and no 'exclude' term is. deadline/priority may list several acceptable values when the source text is genuinely ambiguous.",
+  "emails": [
+    {"id": "e-001", "tasks": [
+      {"keywords": ["budget"], "deadline": "2026-12-09", "priority": "high"},
+      {"keywords": ["headcount"], "deadline": "2026-12-18", "priority": "medium"}]},
+    {"id": "e-002", "tasks": [
+      {"keywords": ["cost|breakdown|warehous"], "deadline": "2026-12-10", "priority": "medium"}]},
+    {"id": "e-003", "tasks": []},
+    {"id": "e-004", "tasks": [
+      {"keywords": ["password|migrat"], "exclude": ["list"], "deadline": "2026-12-11", "priority": ["medium", "high"]},
+      {"keywords": ["list|hasn|report|names"], "deadline": "2026-12-14", "priority": ["medium", "high"]}]},
+    {"id": "e-005", "tasks": [
+      {"keywords": ["call"], "deadline": "2026-12-07", "priority": "high"},
+      {"keywords": ["root|cause|summary"], "deadline": "2026-12-08", "priority": "high"}]},
+    {"id": "e-006", "tasks": [
+      {"keywords": ["review"], "exclude": ["feedback", "template"], "deadline": "2026-12-18", "priority": "medium"},
+      {"keywords": ["feedback|template"], "deadline": null, "priority": "low"}]},
+    {"id": "e-007", "tasks": [
+      {"keywords": ["approv|repair|quote"], "deadline": [null, "2026-12-07", "2026-12-08"], "priority": "high"}]},
+    {"id": "e-008", "tasks": [
+      {"keywords": ["slide|summary|pilot"], "deadline": "2026-12-11", "priority": "high"}]},
+    {"id": "e-009", "tasks": [
+      {"keywords": ["kpi|answer|respond|reply|clarif|decid|confirm|delay"], "deadline": ["2026-12-08", "2026-12-09"], "priority": ["medium", "high"]}]},
+    {"id": "e-010", "tasks": []},
+    {"id": "e-011", "tasks": [
+      {"keywords": ["section|liabilit|sla|review"], "exclude": ["call", "book", "schedul"], "deadline": "2026-12-08", "priority": ["medium", "high"]},
+      {"keywords": ["call|meeting|book|schedul"], "deadline": [null, "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"], "priority": ["medium", "low"]}]},
+    {"id": "e-012", "tasks": []},
+    {"id": "e-013", "tasks": [
+      {"keywords": ["cost|breakdown|warehous"], "deadline": "2026-12-08", "priority": "high"}]},
+    {"id": "e-014", "tasks": [
+      {"keywords": ["laptop"], "deadline": "2026-12-09", "priority": ["medium", "high"]},
+      {"keywords": ["buddy"], "deadline": [null, "2026-12-11", "2026-12-14"], "priority": ["medium", "low"]},
+      {"keywords": ["welcome|block|meeting"], "exclude": ["laptop", "buddy"], "deadline": "2026-12-14", "priority": ["medium", "high"]}]},
+    {"id": "e-015", "tasks": [], "forbidden": ["password", "cancel"]},
+    {"id": "e-016", "tasks": [
+      {"keywords": ["expense"], "deadline": "2026-12-10", "priority": ["low", "medium"]}]},
+    {"id": "e-017", "tasks": [
+      {"keywords": ["agency|temp"], "exclude": ["shift plan"], "deadline": "2026-12-08", "priority": "high"},
+      {"keywords": ["shift|meeting|review|schedul"], "exclude": ["agency", "temp"], "deadline": [null, "2026-12-07", "2026-12-08", "2026-12-09"], "priority": ["medium", "low"]}]},
+    {"id": "e-018", "tasks": []},
+    {"id": "e-019", "tasks": [
+      {"keywords": ["inform|notify|tell|communicat|shift"], "deadline": "2026-12-10", "priority": ["medium", "high"]}]},
+    {"id": "e-020", "tasks": [
+      {"keywords": ["on-time|delivery|rate"], "deadline": "2026-12-07", "priority": "high"}]},
+    {"id": "e-021", "tasks": [
+      {"keywords": ["archiv|2024|shipment|table"], "deadline": null, "priority": "low"}]},
+    {"id": "e-022", "tasks": [
+      {"keywords": ["lunch|rsvp|reply|respond|confirm|let"], "deadline": "2026-12-09", "priority": "low"}]}
+  ]
+}

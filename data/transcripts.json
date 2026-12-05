@@ -1,0 +1,32 @@
+[
+  {
+    "id": "t-001", "title": "Weekly Operations Sync", "meeting_date": "2026-12-07",
+    "attendees": ["alex", "tom", "mei", "lukas"],
+    "content": "Alex: Morning everyone. Main topics are peak week, the forklift, and the WMS upgrade.\nTom: Peak week starts on the 14th. I still need to finalize the shift plan; I'll have it done by Wednesday.\nAlex: Good. I'll approve the temp agency request by tomorrow so the agency has enough notice.\nTom: Forklift 3 is still down. The repair quote is 2,400 euros.\nAlex: Let's go ahead with the repair. Decision made, I'll sign the quote today.\nMei: The on-time delivery dashboard needs the new KPI definition. I can update it by Friday.\nLukas: The WMS upgrade is on Saturday the 12th. I'll confirm the rollback plan by Thursday.\nAlex: Please do. We agreed the weekend shift starts at 12:00 on Saturday instead of 08:00 because of the downtime.\nTom: Fine with me.\nAlex: Thanks all, same time next week."
+  },
+  {
+    "id": "t-002", "title": "Northgate Pricing Review", "meeting_date": "2026-12-04",
+    "attendees": ["alex", "daniel", "priya", "nora"],
+    "content": "Daniel: Northgate wants a revised proposal. They are comparing us with two competitors.\nPriya: Our margin on warehousing is already thin. I'll run a margin analysis on the new rates by Wednesday the 9th.\nAlex: I'll prepare the warehousing cost breakdown by Thursday the 10th.\nNora: On the contract side, I'll send the redlined MSA to Northgate by Friday the 11th.\nDaniel: We decided to offer a 3 percent discount at most, and only on a two-year term.\nPriya: Agreed, no more than 3 percent.\nDaniel: I'll schedule the decision meeting with Northgate for next week.\nAlex: Sounds good."
+  },
+  {
+    "id": "t-003", "title": "Harbor Foods Escalation Call", "meeting_date": "2026-12-07",
+    "attendees": ["alex", "aisha", "tom"],
+    "content": "Aisha: Harbor Foods is upset. The shipment arrived two days late and they mention penalties.\nTom: The delay came from a carrier capacity issue at the cross-dock. I'll write the root-cause analysis and send it by tomorrow.\nAisha: I'll send them an apology today and offer a service credit.\nAlex: We decided to cap the service credit at 5 percent of the shipment value.\nAlex: I'll review the penalty clauses in our carrier contract by Friday so we can recover costs.\nAisha: Thanks. I'll keep the customer updated."
+  },
+  {
+    "id": "t-004", "title": "IT Security Briefing", "meeting_date": "2026-12-03",
+    "attendees": ["alex", "lukas", "sofia"],
+    "content": "Lukas: Quick briefing on the password manager migration. The deadline for managers is December 11.\nLukas: I'll send a step-by-step guide to all managers by tomorrow.\nSofia: We should include security training in onboarding. I'll add it to the onboarding checklist by the 18th.\nLukas: Each department needs a security champion. Alex, can you nominate someone from operations by next Friday?\nAlex: Yes, I'll nominate someone by the 11th.\nLukas: Decision: phishing simulations will run quarterly starting in January."
+  },
+  {
+    "id": "t-005", "title": "Q1 Planning Kickoff", "meeting_date": "2026-12-02",
+    "attendees": ["alex", "james", "priya", "daniel"],
+    "content": "James: For Q1 our focus is warehouse automation and customer retention. That's decided.\nJames: Alex, please draft the Q1 operations OKRs by December 16.\nAlex: Will do.\nDaniel: I'll deliver the Q1 sales forecast by the 14th.\nPriya: I'll share the Q1 budget envelope for each department by Friday the 11th.\nJames: We also agreed to freeze new hiring in Q1 except for the warehouse.\nJames: Let's reconvene after the board meeting."
+  },
+  {
+    "id": "t-006", "title": "1:1 Alex / Mei", "meeting_date": "2026-12-04",
+    "attendees": ["alex", "mei"],
+    "content": "Alex: How are things going?\nMei: Good. I'd like to take an SQL performance tuning course next quarter.\nAlex: Sounds useful. Send me the cost and I'll approve the course budget by next Friday.\nMei: Thanks. I'll also share the KPI definition document by Wednesday.\nAlex: Great. We agreed that you will own the on-time delivery dashboard from now on.\nMei: Happy to."
+  }
+]

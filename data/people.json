@@ -1,0 +1,12 @@
+[
+  {"id": "alex", "name": "Alex Morgan", "role": "Operations Manager", "team": "Operations", "email": "alex.morgan@brightwave.example"},
+  {"id": "priya", "name": "Priya Raman", "role": "Finance Lead", "team": "Finance", "email": "priya.raman@brightwave.example"},
+  {"id": "daniel", "name": "Daniel Okafor", "role": "Head of Sales", "team": "Sales", "email": "daniel.okafor@brightwave.example"},
+  {"id": "mei", "name": "Mei Chen", "role": "Data Analyst", "team": "Operations", "email": "mei.chen@brightwave.example"},
+  {"id": "lukas", "name": "Lukas Weber", "role": "IT Manager", "team": "IT", "email": "lukas.weber@brightwave.example"},
+  {"id": "sofia", "name": "Sofia Alvarez", "role": "HR Business Partner", "team": "HR", "email": "sofia.alvarez@brightwave.example"},
+  {"id": "tom", "name": "Tom Becker", "role": "Warehouse Supervisor", "team": "Operations", "email": "tom.becker@brightwave.example"},
+  {"id": "nora", "name": "Nora Lindqvist", "role": "Legal Counsel", "team": "Legal", "email": "nora.lindqvist@brightwave.example"},
+  {"id": "james", "name": "James Whitfield", "role": "CEO", "team": "Leadership", "email": "james.whitfield@brightwave.example"},
+  {"id": "aisha", "name": "Aisha Bello", "role": "Customer Success Manager", "team": "Sales", "email": "aisha.bello@brightwave.example"}
+]

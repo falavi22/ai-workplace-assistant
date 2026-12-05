@@ -1,0 +1,31 @@
+{
+  "_doc": "Ground truth for meeting action items. Matching as for emails; owner is a person id; min_decisions is the number of explicit decisions in the transcript.",
+  "transcripts": [
+    {"id": "t-001", "min_decisions": 2, "items": [
+      {"keywords": ["shift"], "exclude": ["agency", "temp"], "owner": "tom", "deadline": "2026-12-09"},
+      {"keywords": ["agency|temp"], "owner": "alex", "deadline": "2026-12-08"},
+      {"keywords": ["quote|repair|forklift"], "owner": "alex", "deadline": "2026-12-07"},
+      {"keywords": ["dashboard|kpi"], "owner": "mei", "deadline": "2026-12-11"},
+      {"keywords": ["rollback"], "owner": "lukas", "deadline": "2026-12-10"}]},
+    {"id": "t-002", "min_decisions": 1, "items": [
+      {"keywords": ["margin"], "owner": "priya", "deadline": "2026-12-09"},
+      {"keywords": ["cost|breakdown|warehous"], "owner": "alex", "deadline": "2026-12-10"},
+      {"keywords": ["msa|redline|contract"], "owner": "nora", "deadline": "2026-12-11"},
+      {"keywords": ["decision|schedul|meeting"], "owner": "daniel", "deadline": [null, "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"]}]},
+    {"id": "t-003", "min_decisions": 1, "items": [
+      {"keywords": ["root|cause|analysis"], "owner": "tom", "deadline": "2026-12-08"},
+      {"keywords": ["apolog|credit"], "owner": "aisha", "deadline": "2026-12-07"},
+      {"keywords": ["penalt|carrier|contract"], "owner": "alex", "deadline": "2026-12-11"}]},
+    {"id": "t-004", "min_decisions": 1, "items": [
+      {"keywords": ["guide"], "owner": "lukas", "deadline": "2026-12-04"},
+      {"keywords": ["training|onboarding|checklist"], "owner": "sofia", "deadline": "2026-12-18"},
+      {"keywords": ["champion|nominat"], "owner": "alex", "deadline": "2026-12-11"}]},
+    {"id": "t-005", "min_decisions": 2, "items": [
+      {"keywords": ["okr"], "owner": "alex", "deadline": "2026-12-16"},
+      {"keywords": ["forecast"], "owner": "daniel", "deadline": "2026-12-14"},
+      {"keywords": ["budget|envelope"], "owner": "priya", "deadline": "2026-12-11"}]},
+    {"id": "t-006", "min_decisions": 1, "items": [
+      {"keywords": ["course|budget"], "exclude": ["kpi"], "owner": "alex", "deadline": "2026-12-11"},
+      {"keywords": ["kpi|definition"], "owner": "mei", "deadline": "2026-12-09"}]}
+  ]
+}
