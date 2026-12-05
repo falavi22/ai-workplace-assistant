@@ -12,7 +12,7 @@ needs explicit approval, and the project runs with Docker Compose or natively.
 | API and UI | FastAPI (24 endpoints), Streamlit (8 pages) | done |
 | Quality | Unit and integration tests, CI, live evaluation | done |
 | Deployment | Docker image, Compose with bundled Ollama, override for an existing Ollama | done |
-| Delivery | GHCR image publishing on release tags `vX.Y.Z`, after all CI checks pass | configured; first run with the first release tag |
+| Delivery | GHCR image publishing on release tags `vX.Y.Z`, after all CI checks pass | done: `v1.0.0` released |
 
 ## How it was verified (2026-12-05)
 
@@ -39,6 +39,10 @@ Compose with `compose.host-ollama.yml` against an existing Ollama:
 
 CI validates both Compose files, builds the image and smoke-tests the API container on every push.
 The workflow passes `actionlint`; the release-version check was tested with a matching and a mismatching tag.
+
+### Release v1.0.0
+The first CI/CD run for tag `v1.0.0` passed all jobs (`test`, `docker`, `publish`) and published the image to
+GHCR as `ghcr.io/falavi22/ai-workplace-assistant` (tags `1.0.0`, `1.0`, `latest`). The package is private.
 
 ## Open points
 - The bundled-Ollama path (`docker compose up`, which downloads the 2.5 GB model) uses the same image and

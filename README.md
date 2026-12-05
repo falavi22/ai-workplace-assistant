@@ -67,8 +67,8 @@ Open **http://127.0.0.1:8601** (UI) or **http://127.0.0.1:8600/docs** (API). Por
 and are configurable (`API_PORT`, `UI_PORT`, `OLLAMA_PORT`).
 
 Compose starts `ollama` (pinned image, models in a named volume) → `ollama-init` (pulls `OLLAMA_MODEL` only if
-missing) → `api` (creates and seeds the SQLite database in a named volume) → `ui`. Each service has a health
-check and a memory limit.
+missing, then exits) → `api` (creates and seeds the SQLite database in a named volume) → `ui`. The
+long-running services `ollama`, `api` and `ui` each have a health check and a memory limit.
 
 **Already running Ollama on the host?** Reuse it instead of the bundled one (saves ~6 GB of disk; Linux only,
 because it uses host networking to reach an Ollama bound to `127.0.0.1`):
@@ -201,7 +201,8 @@ evaluation set, so there is no held-out set. The improvements were general rathe
 | [Final](eval/results/qwen3_4b-instruct.md) | 1.00 | 92% | 100% | 100% |
 
 **Remaining failures in the final run:**
-- **Wrong date:** one email deadline ("call them *today*" was dated tomorrow).
+- **Wrong email deadlines:** two of 25, each off by one day ("call them *today*" was dated tomorrow;
+  "by *Thursday*" was dated Wednesday).
 - **Transcript deadlines:** a quarter of them are off by a day or more.
 - **Conflicting proposal:** in one scheduling scenario, the model proposed a conflicting time after
   looking up free slots. The validator blocked approval and offered three free alternatives.
