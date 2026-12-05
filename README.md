@@ -119,8 +119,40 @@ Main endpoints: `POST /emails/{id}/analyze`, `POST /transcripts/{id}/analyze`, `
 `pytest` runs 59 unit and integration tests in about 20 s without a model. A scripted fake chat client
 drives the real Agent Framework tool-calling and approval machinery. The integration tests check that no
 task or event changes before approval, and cover rejection, expiry, double approval, re-validation and
-error mapping. `pytest -m live` adds two smoke tests against the running model. GitHub Actions runs lint and
-tests, builds the Docker image and smoke-tests the API container.
+error mapping. `pytest -m live` adds two smoke tests against the running model.
+
+## CI/CD
+
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push to `main`, on pull requests and on
+release tags:
+
+| Job | Runs on | What it does |
+|---|---|---|
+| `test` | all | Locked install, `ruff`, `pytest` (no model needed) |
+| `docker` | all, after `test` | Validates both Compose files, builds the image, smoke-tests the API container |
+| `publish` | tags `vX.Y.Z`, after `test` and `docker` pass | Checks that the tag matches the project version, then builds and pushes the image to GHCR |
+
+Publishing uses the built-in `GITHUB_TOKEN` (`packages: write` in that job only); no other credentials are
+needed. The image goes to `ghcr.io/falavi22/ai-workplace-assistant` with the tags `X.Y.Z`, `X.Y` and `latest`
+(`latest` only for releases without a pre-release suffix), for `linux/amd64`. A new GHCR package is private
+and stays private when the repository is made public; change its visibility under *Package settings*.
+
+**Release:** set the same version in `pyproject.toml`, `src/workplace_assistant/api/main.py` and the
+`image:` tag in `compose.yaml`, commit, then:
+
+```bash
+git tag v1.0.0 && git push origin v1.0.0
+```
+
+**Using the published image** (log in first while the package is private; a personal access token with
+`read:packages` is enough):
+
+```bash
+echo "$GHCR_TOKEN" | docker login ghcr.io -u <github-user> --password-stdin
+docker pull ghcr.io/falavi22/ai-workplace-assistant:1.0.0
+docker tag ghcr.io/falavi22/ai-workplace-assistant:1.0.0 workplace-assistant:1.0.0
+docker compose up -d --no-build      # Compose then uses the pulled image instead of building it
+```
 
 ## Evaluation
 

@@ -12,6 +12,7 @@ needs explicit approval, and the project runs with Docker Compose or natively.
 | API and UI | FastAPI (24 endpoints), Streamlit (8 pages) | done |
 | Quality | Unit and integration tests, CI, live evaluation | done |
 | Deployment | Docker image, Compose with bundled Ollama, override for an existing Ollama | done |
+| Delivery | GHCR image publishing on release tags `vX.Y.Z`, after all CI checks pass | configured; first run with the first release tag |
 
 ## How it was verified (2026-12-05)
 
@@ -37,6 +38,7 @@ Compose with `compose.host-ollama.yml` against an existing Ollama:
 | Isolation | ✅ Only the project's image and volume were added; other containers, volumes and networks unchanged |
 
 CI validates both Compose files, builds the image and smoke-tests the API container on every push.
+The workflow passes `actionlint`; the release-version check was tested with a matching and a mismatching tag.
 
 ## Open points
 - The bundled-Ollama path (`docker compose up`, which downloads the 2.5 GB model) uses the same image and
